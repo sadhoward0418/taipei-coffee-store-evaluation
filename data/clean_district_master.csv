@@ -1,0 +1,4 @@
+﻿district_code,district,total_pop_114,age_20_39_114,age_20_39_pct_114,age_40_59_114,age_60_plus_114,households_11510,total_pop_11510,male_pop_11510,female_pop_11510,avg_household_size_11510,mrt_line_stops,mrt_unique_stations,bus_stops,bus_unique_names,osm_85c,osm_cama,osm_ikari,osm_starbucks,osm_louisa,osm_coffee_total,registry_active_total,registry_active_unique_addr,pop_per_coffee_store,target_age_per_coffee_store
+63000040,中山區,212152,45435,21.42,66232,70218,103863,210371,95998,114373,2.03,7,6,275,155,2,6,3,14,10,35,20,18,6010.6,1298.1
+63000020,信義區,201446,44662,22.17,61116,68206,91087,199142,93281,105861,2.19,6,6,200,121,1,3,1,8,6,19,14,14,10481.2,2350.6
+63000030,大安區,282328,53497,18.95,83530,93264,121011,279535,128724,150811,2.31,14,10,247,145,2,7,2,21,20,52,32,32,5375.7,1028.8
